@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Michalis 👋
+**Aspiring SOC Analyst | BCompSc (Cybersecurity), Adelaide University — graduating June 2027 | Open to relocating anywhere in Australia**
 
-<!--
-**MichalisSingh/MichalisSingh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm looking for a **SOC / cybersecurity internship**, and I'm also open to software engineering roles.
 
-Here are some ideas to get you started:
+## Featured work
+| Project | What it shows |
+|---|---|
+| [CodeCoach](https://github.com/MichalisSingh/CodeCoach) | React app for practising coding interviews: 30 JS problems, sandboxed test runner, algorithm visualisers, spaced repetition |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Toolkit
+JavaScript · React · Vite · Tailwind CSS · Git
+
+## Certifications
+- CompTIA Security+ (in progress)
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/michalis-singh/) · [Email](mailto:michalis.singh@gmail.com)
