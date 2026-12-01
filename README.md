@@ -1,17 +1,21 @@
 # Hi, I'm Michalis 👋
 **Aspiring SOC Analyst | BCompSc (Cybersecurity), Adelaide University — graduating June 2027 | Open to relocating anywhere in Australia**
 
-I'm looking for a **SOC / cybersecurity internship**, and I'm also open to software engineering roles.
+Cybersecurity student focused on defensive security. I run a home SOC lab with Wazuh SIEM and I'm looking for a **SOC / cybersecurity internship**. I'm also open to software engineering roles.
 
 ## Featured work
 | Project | What it shows |
 |---|---|
+| [cybersecurity-portfolio](https://github.com/MichalisSingh/cybersecurity-portfolio) | Home SOC lab: Wazuh SIEM, Kali Linux and Windows Server 2019 on a segmented virtual network |
 | [CodeCoach](https://github.com/MichalisSingh/CodeCoach) | React app for practising coding interviews: 30 JS problems, sandboxed test runner, algorithm visualisers, spaced repetition |
 
 ## Toolkit
-JavaScript · React · Vite · Tailwind CSS · Git
+**Security:** Wazuh · Kali Linux · Windows Server · Linux · SQL  
+**Dev:** JavaScript · React · Vite · Tailwind CSS · Git
 
-## Certifications
+## Certifications & training
+- Cyberbit Certificate of Continuing Education — 27 MITRE framework defensive skills (Nov 2026)
+- Google Cybersecurity Professional Certificate (in progress)
 - CompTIA Security+ (in progress)
 
 ## Contact
