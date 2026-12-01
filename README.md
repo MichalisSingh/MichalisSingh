@@ -10,7 +10,7 @@ Cybersecurity student focused on defensive security. I run a home SOC lab with W
 | [CodeCoach](https://github.com/MichalisSingh/CodeCoach) | React app for practising coding interviews: 30 JS problems, sandboxed test runner, algorithm visualisers, spaced repetition |
 
 ## Toolkit
-**Security:** Wazuh · Kali Linux · Windows Server · Linux · SQL  
+**Security:** Wazuh · Kali Linux · Windows Server · Linux
 **Dev:** JavaScript · React · Vite · Tailwind CSS · Git
 
 ## Certifications & training
