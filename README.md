@@ -11,6 +11,7 @@ Cybersecurity student focused on defensive security. I run a home SOC lab with W
 
 ## Toolkit
 **Security:** Wazuh · Kali Linux · Windows Server · Linux
+
 **Dev:** JavaScript · React · Vite · Tailwind CSS · Git
 
 ## Certifications & training
