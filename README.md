@@ -1,23 +1,27 @@
 # Hi, I'm Michalis 👋
-**Aspiring SOC Analyst | BCompSc (Cybersecurity), Adelaide University — graduating June 2027 | Open to relocating anywhere in Australia**
+**Aspiring SOC Analyst | BCompSc (Cybersecurity), Adelaide University — graduating June 2027**
+Based in Adelaide · open to relocating anywhere in Australia · [LinkedIn](https://www.linkedin.com/in/michalis-singh/) · [Email](mailto:michalis.singh@gmail.com)
 
-Cybersecurity student focused on defensive security. I run a home SOC lab with Wazuh SIEM and I'm looking for a **SOC / cybersecurity internship**. I'm also open to software engineering roles.
+Cybersecurity student focused on defensive security. I run a home SOC lab with Wazuh SIEM and Sysmon, where I've written and tested my first custom detection rule mapped to MITRE ATT&CK; attack simulation with Atomic Red Team is next. I'm looking for a **SOC / cybersecurity internship**, and I'm also open to software engineering roles.
 
 ## Featured work
 | Project | What it shows |
 |---|---|
-| [cybersecurity-portfolio](https://github.com/MichalisSingh/cybersecurity-portfolio) | Home SOC lab (Wazuh SIEM, Kali Linux, Windows Server 2019) with an incident report and a security audit |
+| [home-soc-lab](https://github.com/MichalisSingh/home-soc-lab) | Home SOC lab: Wazuh SIEM + Windows 11 endpoint with Sysmon and PowerShell logging. A custom detection rule mapped to MITRE ATT&CK and tested on a real event, with evidence and the problems I hit along the way |
 | [CodeCoach](https://github.com/MichalisSingh/CodeCoach) | React app for practising coding interviews: 30 JS problems, sandboxed test runner, algorithm visualisers, spaced repetition |
+| [cybersecurity-portfolio](https://github.com/MichalisSingh/cybersecurity-portfolio) | My first lab (archived), an incident report and a security audit |
+
+## Coursework highlights
+- **Network Security (INFO2010):** hands-on FortiGate NGFW labs and a practical demo: firewall policies, SD-WAN with failover, web filtering with HTTPS inspection, IPsec VPN
+- **Cyber Tools and Attacks (INFO1009):** capture-the-flag challenges and malware analysis
+
+## Currently working on
+- Simulating attacks with Atomic Red Team and writing detections for them (scheduled tasks, account creation)
+- CompTIA Security+
 
 ## Toolkit
-**Security:** Wazuh · Kali Linux · Windows Server · Linux
+**Security:** Wazuh · Sysmon · Windows event & PowerShell logging · MITRE ATT&CK · FortiGate · Linux · Kali Linux · VirtualBox
 
 **Dev:** JavaScript · React · Vite · Tailwind CSS · Git
 
-## Certifications & training
-- Cyberbit Certificate of Continuing Education — 27 MITRE framework defensive skills (Nov 2026)
-- Google Cybersecurity Professional Certificate (in progress)
-- CompTIA Security+ (in progress)
-
-## Contact
-[LinkedIn](https://www.linkedin.com/in/michalis-singh/) · [Email](mailto:michalis.singh@gmail.com)
+##
